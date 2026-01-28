@@ -20,7 +20,7 @@ const testimonials = [
 
 export default function TestimonialsSection() {
     const [activeIndex, setActiveIndex] = useState(0);
-    const quoteRef = useRef<HTMLQuoteElement>(null);
+    const quoteRef = useRef<HTMLParagraphElement>(null);
     const citeRef = useRef<HTMLElement>(null);
 
     const changeSlide = (index: number) => {
